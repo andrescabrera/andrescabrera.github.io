@@ -9,8 +9,7 @@ const ContactSection: React.FC = () => {
   const otherLinks = [
     { label: 'GitHub', href: profile.basics.github },
     { label: 'Upwork', href: 'https://www.upwork.com/freelancers/~0142a6acf7665542e5' },
-    { label: 'WhatsApp · VE', href: 'https://wa.me/584126204490' },
-    { label: 'WhatsApp · AR', href: 'https://wa.me/5491135833449' },
+    { label: 'WhatsApp', href: 'https://wa.me/5491135833449' },
     { label: t.contact.referral, href: 'https://app.onstrider.com/r/andres_mcmjbt' },
   ];
   return (
