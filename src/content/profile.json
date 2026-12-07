@@ -192,7 +192,7 @@
         ],
         "es": [
           "Construí una plataforma de esports orientada a eventos como parte del equipo técnico fundador, desde el desarrollo inicial hasta su lanzamiento.",
-          "Construí todo el BFF en Node.js — NestJS sobre Fastify con un gateway GraphQL en Mercurius — agrupando llamadas a 10+ microservicios en un único entrypoint simplificado; luego lo migramos a Bun.",
+          "Construí todo el BFF en Node.js — NestJS sobre Fastify con un gateway GraphQL en Mercurius — agrupando 10+ microservicios en un único entrypoint simplificado; luego lo migramos a Bun.",
           "Implementé el chat con WebSockets y Redis Pub/Sub, que atendió a miles de usuarios concurrentes en producción.",
           "Desarrollé algoritmos de búsqueda de publicaciones con una mejora estimada del 40–60 % en el renderizado del timeline, y aporté a decisiones técnicas, de negocio y de contratación."
         ]
@@ -341,7 +341,7 @@
     {
       "id": "backend",
       "name": { "en": "Backend", "es": "Backend" },
-      "items": ["Node.js", "Bun", "Kotlin", "Scala", "Java", "PHP 8", "Spring", "REST", "GraphQL", "gRPC", "WebSockets"]
+      "items": ["Node.js", "Kotlin", "Scala", "Java", "PHP 8", "Spring", "REST", "GraphQL", "gRPC", "WebSockets"]
     },
     {
       "id": "distribution",
