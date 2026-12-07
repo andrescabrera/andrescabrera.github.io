@@ -14,8 +14,8 @@
       "es": "Backend, arquitectura y modernización de productos"
     },
     "summary": {
-      "en": "I build backend systems, integrate flight distribution and payment platforms, and modernize existing products. My work combines hands-on engineering, technical leadership and agent-assisted delivery — for both long-term roles and consulting engagements.",
-      "es": "Desarrollo sistemas backend, integro plataformas de distribución aérea y pagos, y modernizo productos existentes. Combino desarrollo, liderazgo técnico y entrega asistida por agentes, tanto en equipos de trabajo como en proyectos de consultoría."
+      "en": "I build backend systems in JVM and Node.js, integrate flight distribution and payment platforms, and modernize existing products. My work combines hands-on engineering, technical leadership and agent-assisted delivery — for both long-term roles and consulting engagements.",
+      "es": "Desarrollo sistemas backend en JVM y Node.js, integro plataformas de distribución aérea y pagos, y modernizo productos existentes. Combino desarrollo, liderazgo técnico y entrega asistida por agentes, tanto en equipos de trabajo como en proyectos de consultoría."
     },
     "location": {
       "en": "Remote · Argentina (UTC−3)",
@@ -30,8 +30,8 @@
       "es": "Estudios de Licenciatura en Informática — Universidad de Palermo"
     },
     "earlierExperience": {
-      "en": "Earlier experience in middleware and enterprise applications at Efectivo SI, Dirección Nacional de Migraciones and Edesur.",
-      "es": "Experiencia previa en middleware y aplicaciones empresariales en Efectivo SI, Dirección Nacional de Migraciones y Edesur."
+      "en": "Earlier experience at Efectivo SI, Dirección Nacional de Migraciones and Edesur.",
+      "es": "Experiencia previa en Efectivo SI, Dirección Nacional de Migraciones y Edesur."
     }
   },
   "proofPoints": [
@@ -182,19 +182,19 @@
       "end": "2025-04",
       "domain": "engineering",
       "role": { "en": "Founding Engineer", "es": "Ingeniero del equipo fundador" },
-      "stack": ["Kotlin", "Kafka", "GraphQL", "WebSockets", "Redis", "AWS"],
+      "stack": ["Node.js", "NestJS", "Fastify", "Mercurius", "Bun", "Kotlin", "Kafka", "WebSockets", "Redis", "AWS"],
       "highlights": {
         "en": [
           "Built an event-driven esports platform as part of the founding engineering team, from initial development to production launch.",
+          "Built the entire BFF in Node.js — NestJS on Fastify with a Mercurius GraphQL gateway — and later migrated it to Bun.",
           "Implemented real-time chat with WebSockets and Redis Pub/Sub that served thousands of concurrent users in production.",
-          "Developed post lookup algorithms with an estimated 40–60% improvement in timeline rendering for the planned user base.",
-          "Contributed to technical and business decisions and recruited specialized engineers to accelerate the production launch."
+          "Developed post lookup algorithms with an estimated 40–60% improvement in timeline rendering, and contributed to technical, business and hiring decisions."
         ],
         "es": [
           "Construí una plataforma de esports orientada a eventos como parte del equipo técnico fundador, desde el desarrollo inicial hasta su lanzamiento.",
+          "Construí todo el BFF en Node.js — NestJS sobre Fastify con un gateway GraphQL en Mercurius — y luego lo migramos a Bun.",
           "Implementé el chat con WebSockets y Redis Pub/Sub, que atendió a miles de usuarios concurrentes en producción.",
-          "Desarrollé algoritmos de búsqueda de publicaciones con una mejora estimada del 40–60 % en el renderizado del timeline para la base de usuarios prevista.",
-          "Participé en decisiones técnicas y de negocio y en la contratación de ingenieros especializados para acelerar la salida a producción."
+          "Desarrollé algoritmos de búsqueda de publicaciones con una mejora estimada del 40–60 % en el renderizado del timeline, y aporté a decisiones técnicas, de negocio y de contratación."
         ]
       }
     },
@@ -250,10 +250,10 @@
       "end": "2018-10",
       "domain": "travel",
       "role": { "en": "Full Stack Java Developer", "es": "Desarrollador Java Full Stack" },
-      "stack": ["Java", "Spring", "Angular", "Spring Cloud Stream"],
+      "stack": ["Java", "Spring", "Angular", "Spring Cloud Stream", "Node.js"],
       "highlights": {
-        "en": ["Developed a travel back-office platform with Spring and Angular, including a SAP Travel One billing integration using Spring Cloud Stream."],
-        "es": ["Desarrollé una plataforma de back-office de viajes con Spring y Angular e integré la facturación de SAP Travel One mediante Spring Cloud Stream."]
+        "en": ["Developed a travel back-office platform with Spring, Angular and Node.js, including a SAP Travel One billing integration using Spring Cloud Stream."],
+        "es": ["Desarrollé una plataforma de back-office de viajes con Spring, Angular y Node.js e integré la facturación de SAP Travel One mediante Spring Cloud Stream."]
       }
     },
     {
@@ -264,10 +264,10 @@
       "domain": "engineering",
       "role": { "en": "Full Stack Java Developer", "es": "Desarrollador Java Full Stack" },
       "engagement": { "en": "Project contract · 8 months", "es": "Contrato por proyecto · 8 meses" },
-      "stack": ["Spring", "Kafka Streams", "Spring Cloud Dataflow"],
+      "stack": ["Spring", "Kafka Streams", "Spring Cloud Dataflow", "Node.js"],
       "highlights": {
-        "en": ["Worked on the Value Capture Transformation project, migrating royalties and billing integrations to an event-driven cloud architecture with Kafka Streams and Spring Cloud Dataflow."],
-        "es": ["Trabajé en Value Capture Transformation, migrando la gestión de regalías e integraciones de facturación a una arquitectura cloud orientada a eventos con Kafka Streams y Spring Cloud Dataflow."]
+        "en": ["Worked on the Value Capture Transformation project, migrating royalties and billing integrations to an event-driven cloud architecture with Kafka Streams and Spring Cloud Dataflow; also used Node.js."],
+        "es": ["Trabajé en Value Capture Transformation migrando regalías y facturación a una arquitectura cloud orientada a eventos con Kafka Streams y Spring Cloud Dataflow; también usé Node.js."]
       }
     },
     {
@@ -330,7 +330,7 @@
       "name": "eSportunity",
       "url": "https://www.upwork.com/freelancers/~0142a6acf7665542e5?p=1907834074140811264",
       "status": { "en": "Launched · discontinued", "es": "Lanzado · cerrado" },
-      "stack": ["Kotlin", "Kafka", "GraphQL", "WebSockets", "Redis"],
+      "stack": ["Node.js", "NestJS", "Fastify", "Mercurius", "Bun", "Kotlin", "Kafka", "WebSockets", "Redis"],
       "challenge": {
         "en": "Build an esports talent platform from its initial stage, with an opportunity board, community feed and real-time messaging.",
         "es": "Construir desde su etapa inicial una plataforma de talento en esports, con bolsa de oportunidades, feed comunitario y mensajería en tiempo real."
@@ -342,6 +342,11 @@
       "id": "backend",
       "name": { "en": "Backend", "es": "Backend" },
       "items": ["Kotlin", "Scala", "Java", "PHP 8", "Spring", "GraphQL", "gRPC"]
+    },
+    {
+      "id": "nodejs",
+      "name": { "en": "Node.js & Bun", "es": "Node.js y Bun" },
+      "items": ["Node.js", "NestJS", "Fastify", "Mercurius", "Bun"]
     },
     {
       "id": "distribution",
