@@ -74,7 +74,7 @@
       {
         "id": "agentic-coding",
         "title": { "en": "Agentic Coding", "es": "Agentic Coding" },
-        "items": ["Harness Engineering", "Skills", "Claude Code", "OpenCode"],
+        "items": ["Harness Engineering", "Skills", "Claude Code", "OpenCode", "PI"],
         "details": {
           "en": [
             "Harness Engineering: configuring the execution environment, context and tools for coding agents.",
@@ -89,7 +89,7 @@
       {
         "id": "ai-automation",
         "title": { "en": "Automation & orchestration", "es": "Automatización y orquestación" },
-        "items": ["n8n", "LangGraph"],
+        "items": ["n8n", "LangChain", "LangGraph"],
         "details": {
           "en": [
             "Workflow automation and service integrations with n8n.",
@@ -119,7 +119,7 @@
       {
         "id": "agent-tool-integration",
         "title": { "en": "Agent tool integration", "es": "Integración de herramientas para agentes" },
-        "items": ["MCP", "WebMCP"],
+        "items": ["MCP", "WebMCP", "A2A"],
         "details": {
           "en": [
             "Connecting product capabilities and tools to agent workflows through MCP and WebMCP.",
@@ -141,7 +141,7 @@
       {
         "id": "moe",
         "title": { "en": "MoE", "es": "MoE" },
-        "items": ["Qwen3.6-35B-A3B", "Qwen3.8-Flash-Next"]
+        "items": ["Qwen4-35B-A3B", "Qwen3.8-Flash-Next"]
       },
       {
         "id": "dense",
@@ -341,12 +341,7 @@
     {
       "id": "backend",
       "name": { "en": "Backend", "es": "Backend" },
-      "items": ["Kotlin", "Scala", "Java", "PHP 8", "Spring", "GraphQL", "gRPC"]
-    },
-    {
-      "id": "nodejs",
-      "name": { "en": "Node.js & Bun", "es": "Node.js y Bun" },
-      "items": ["Node.js", "NestJS", "Fastify", "Mercurius", "Bun"]
+      "items": ["Node.js", "Bun", "Kotlin", "Scala", "Java", "PHP 8", "Spring", "REST", "GraphQL", "gRPC", "WebSockets"]
     },
     {
       "id": "distribution",
@@ -356,7 +351,7 @@
     {
       "id": "platform",
       "name": { "en": "Infrastructure & events", "es": "Infraestructura y eventos" },
-      "items": ["Docker", "Kubernetes", "AWS", "Kafka", "Redis", "AWS SQS"]
+      "items": ["AWS", "Kafka", "Redis", "AWS SQS"]
     },
     {
       "id": "payments",
@@ -371,7 +366,7 @@
     {
       "id": "delivery",
       "name": { "en": "Delivery & observability", "es": "Entrega y observabilidad" },
-      "items": ["CI/CD", "Google Tag Manager"],
+      "items": ["Docker", "Kubernetes", "CI/CD", "Splunk", "Datadog", "New Relic", "Grafana", "Prometheus"],
       "detail": {
         "en": "Software delivery, production traceability and technical leadership.",
         "es": "Entrega de software, trazabilidad en producción y liderazgo técnico."

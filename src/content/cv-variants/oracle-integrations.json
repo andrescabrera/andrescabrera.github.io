@@ -9,8 +9,8 @@
     "es": "Desarrollo sistemas backend, integro plataformas de distribución aérea y pagos, y modernizo productos existentes.\nExperiencia en Integraciones con Oracle Suites: Salesforce. Siebel. Mobile Workforce Management.\nCombino desarrollo, liderazgo técnico y entrega asistida por agentes, tanto en equipos de trabajo como en proyectos de consultoría."
   },
   "earlierExperience": {
-    "en": "Earlier experience in middleware and enterprise applications at Dirección Nacional de Migraciones.",
-    "es": "Experiencia previa en middleware y aplicaciones empresariales en la Dirección Nacional de Migraciones."
+    "en": "Middleware and enterprise applications at Dirección Nacional de Migraciones.",
+    "es": "Middleware y aplicaciones empresariales en la Dirección Nacional de Migraciones."
   },
   "experience": [
     {
@@ -29,11 +29,11 @@
       "stack": ["Java", "Spring-WS", "Spring REST", "Siebel", "Middleware"],
       "highlights": {
         "en": [
-          "Developed Siebel integrations within Java middleware solutions using Spring-WS and Spring REST for a regional payment processor.",
+          "Built Siebel integrations within Java middleware using Spring-WS and Spring REST.",
           "Contributed to tooling and development methodology improvements for the middleware team."
         ],
         "es": [
-          "Desarrollé integraciones contra Siebel dentro de soluciones middleware en Java con Spring-WS y Spring REST para un procesador de pagos regional.",
+          "Desarrollé integraciones contra Siebel en soluciones middleware en Java con Spring-WS y Spring REST.",
           "Contribuí a la incorporación de herramientas y mejoras de metodología de desarrollo para el equipo de middleware."
         ]
       }
