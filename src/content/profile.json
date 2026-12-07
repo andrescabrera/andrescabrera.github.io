@@ -134,19 +134,14 @@
     ],
     "localModelsTitle": { "en": "Local AI models", "es": "Modelos de IA locales" },
     "localModelsIntro": {
-      "en": "Local deployment and inference with Mixture of Experts (MoE) and dense model architectures.",
-      "es": "Despliegue e inferencia local con arquitecturas Mixture of Experts (MoE) y modelos densos."
+      "en": "Local deployment and inference of Qwen open-weight models.",
+      "es": "Despliegue e inferencia local de modelos abiertos Qwen."
     },
     "localModels": [
       {
-        "id": "moe",
-        "title": { "en": "MoE", "es": "MoE" },
-        "items": ["Qwen4-35B-A3B", "Qwen3.8-Flash-Next"]
-      },
-      {
-        "id": "dense",
-        "title": { "en": "Dense", "es": "Densos" },
-        "items": ["Qwen3.8-27B"]
+        "id": "qwen",
+        "title": { "en": "Qwen", "es": "Qwen" },
+        "items": ["Qwen3.8-27B", "Qwen3.8-Flash-Next", "Qwen4-35B-A3B"]
       }
     ],
     "caseStudyLink": { "en": "See the Venetravel case study", "es": "Ver el caso de Venetravel" }

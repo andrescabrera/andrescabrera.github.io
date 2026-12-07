@@ -143,7 +143,7 @@ for (const lang of ['en', 'es']) {
         <h2>${escape(profile.ai.title[lang])}</h2>
         <div class="skills">
           ${profile.ai.groups.map((group) => `<p><strong>${escape(group.title[lang])}:</strong> ${escape(group.items.join(' · '))}</p>`).join('')}
-          ${profile.ai.localModels.map((group) => `<p><strong>${escape(profile.ai.localModelsTitle[lang])} (${escape(group.title[lang])}):</strong> ${escape(group.items.join(' · '))}</p>`).join('')}
+          ${profile.ai.localModels.length ? `<p><strong>${escape(profile.ai.localModelsTitle[lang])}:</strong> ${escape(profile.ai.localModels.flatMap((group) => group.items).join(' · '))}</p>` : ''}
         </div>
       </section>
       <h2>${t.skills}</h2>
