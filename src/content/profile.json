@@ -345,7 +345,7 @@
     {
       "id": "platform",
       "name": { "en": "Infrastructure & events", "es": "Infraestructura y eventos" },
-      "items": ["AWS", "Kafka", "Redis", "AWS SQS"]
+      "items": ["Docker", "Kubernetes", "AWS", "Kafka", "Redis", "AWS SQS"]
     },
     {
       "id": "payments",
@@ -360,7 +360,7 @@
     {
       "id": "delivery",
       "name": { "en": "Delivery & observability", "es": "Entrega y observabilidad" },
-      "items": ["Docker", "Kubernetes", "CI/CD", "Splunk", "Datadog", "New Relic", "Grafana", "Prometheus"],
+      "items": ["CI/CD", "Splunk", "Datadog", "New Relic", "Grafana", "Prometheus"],
       "detail": {
         "en": "Software delivery, production traceability and technical leadership.",
         "es": "Entrega de software, trazabilidad en producción y liderazgo técnico."
