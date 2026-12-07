@@ -204,11 +204,11 @@
       "highlights": {
         "en": [
           "Led the Authorizer team, working on card authorization, anti-fraud systems and ISO8583 integrations using Netty.",
-          "Led the wallet movements core redesign and development of new features, coordinating engineers across Mexico, Colombia and Argentina."
+          "Led the wallet movements core redesign in Go, improving application performance and security, plus new features, coordinating engineers across Mexico, Colombia and Argentina."
         ],
         "es": [
           "Lideré el equipo Authorizer, trabajando en autorización de tarjetas, sistemas antifraude e integraciones ISO8583 con Netty.",
-          "Lideré el rediseño del núcleo de movimientos de billetera y el desarrollo de nuevas funcionalidades, coordinando ingenieros de México, Colombia y Argentina."
+          "Lideré el rediseño en Go del núcleo de movimientos de billetera — mejor rendimiento y seguridad — y nuevas funcionalidades, coordinando ingenieros de México, Colombia y Argentina."
         ]
       }
     },
