@@ -258,7 +258,6 @@
       "end": "2018-01",
       "domain": "engineering",
       "role": { "en": "Full Stack Java Developer", "es": "Desarrollador Java Full Stack" },
-      "engagement": { "en": "Project contract · 8 months", "es": "Contrato por proyecto · 8 meses" },
       "stack": ["Spring", "Kafka Streams", "Spring Cloud Dataflow", "Node.js"],
       "highlights": {
         "en": ["Worked on the Value Capture Transformation project, migrating royalties and billing integrations to an event-driven cloud architecture with Kafka Streams and Spring Cloud Dataflow; also used Node.js."],
