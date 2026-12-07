@@ -14,7 +14,6 @@ const ExperienceTimeline: React.FC = () => {
             <li id={experience.id} key={experience.id} className="grid md:grid-cols-[185px_1fr] gap-3 md:gap-8 py-6 border-t border-border-dark">
               <div className="text-sm text-text-muted">
                 <p>{formatPeriod(experience.start, experience.end, lang)}</p>
-                {experience.engagement && <p className="mt-1">{experience.engagement[lang]}</p>}
               </div>
               <article>
                 <p className="text-accent-sky-lt text-sm mb-1">{experience.company}</p>
