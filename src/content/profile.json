@@ -186,13 +186,13 @@
       "highlights": {
         "en": [
           "Built an event-driven esports platform as part of the founding engineering team, from initial development to production launch.",
-          "Built the entire BFF in Node.js — NestJS on Fastify with a Mercurius GraphQL gateway — and later migrated it to Bun.",
+          "Built the entire BFF in Node.js — NestJS on Fastify with a Mercurius GraphQL gateway — collapsing calls to 10+ microservices into a single simplified entrypoint; later migrated it to Bun.",
           "Implemented real-time chat with WebSockets and Redis Pub/Sub that served thousands of concurrent users in production.",
           "Developed post lookup algorithms with an estimated 40–60% improvement in timeline rendering, and contributed to technical, business and hiring decisions."
         ],
         "es": [
           "Construí una plataforma de esports orientada a eventos como parte del equipo técnico fundador, desde el desarrollo inicial hasta su lanzamiento.",
-          "Construí todo el BFF en Node.js — NestJS sobre Fastify con un gateway GraphQL en Mercurius — y luego lo migramos a Bun.",
+          "Construí todo el BFF en Node.js — NestJS sobre Fastify con un gateway GraphQL en Mercurius — agrupando llamadas a 10+ microservicios en un único entrypoint simplificado; luego lo migramos a Bun.",
           "Implementé el chat con WebSockets y Redis Pub/Sub, que atendió a miles de usuarios concurrentes en producción.",
           "Desarrollé algoritmos de búsqueda de publicaciones con una mejora estimada del 40–60 % en el renderizado del timeline, y aporté a decisiones técnicas, de negocio y de contratación."
         ]
