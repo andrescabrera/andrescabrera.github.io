@@ -1,22 +1,22 @@
 {
   "id": "java-engineer-x7k2m",
   "title": {
-    "en": "Java Engineer · LATAM",
-    "es": "Ingeniero Java · LATAM"
+    "en": "Software Engineer · LATAM",
+    "es": "Ingeniero de Software · LATAM"
   },
   "headline": {
     "title": {
-      "en": "Java Engineer",
-      "es": "Ingeniero Backend Java"
+      "en": "Software Engineer",
+      "es": "Ingeniero de Software"
     },
     "specialty": {
-      "en": "Backend · JVM · GraphQL · Distributed systems on AWS",
-      "es": "Backend · JVM · GraphQL · Sistemas distribuidos en AWS"
+      "en": "Backend · Go & JVM · GraphQL · Distributed systems on AWS",
+      "es": "Backend · Go y JVM · GraphQL · Sistemas distribuidos en AWS"
     }
   },
   "summary": {
-    "en": "Backend engineer with 10+ years across travel tech and payments, building JVM systems in Java and Kotlin plus Node.js services. I design event-driven microservices on AWS (Kafka, SQS), build GraphQL BFFs from scratch, and run high-throughput, resilient production platforms — 12M flight searches/day. Tech lead coordinating teams across Mexico, Colombia and Argentina; agent-assisted delivery is part of my daily workflow.",
-    "es": "Ingeniero backend con 10+ años en travel tech y pagos, construyendo sistemas JVM en Java y Kotlin junto a servicios Node.js. Diseño microservicios orientados a eventos en AWS (Kafka, SQS), construyo BFF GraphQL desde cero y sostengo plataformas de producción de alto throughput y resilientes — 12M búsquedas de vuelos diarias. Tech lead coordinando equipos en México, Colombia y Argentina; la entrega asistida por agentes forma parte de mi flujo diario."
+    "en": "Backend engineer with 10+ years across travel tech and payments, building systems in Go, JVM (Java/Kotlin) and Node.js. I design event-driven microservices on AWS (Kafka, SQS), build GraphQL BFFs from scratch, and run high-throughput, resilient production platforms — 12M flight searches/day. Tech lead coordinating teams across Mexico, Colombia and Argentina; agent-assisted delivery is part of my daily workflow.",
+    "es": "Ingeniero backend con 10+ años en travel tech y pagos, construyendo sistemas en Go, JVM (Java/Kotlin) y Node.js. Diseño microservicios orientados a eventos en AWS (Kafka, SQS), construyo BFF GraphQL desde cero y sostengo plataformas de producción de alto throughput y resilientes — 12M búsquedas de vuelos diarias. Tech lead coordinando equipos en México, Colombia y Argentina; la entrega asistida por agentes forma parte de mi flujo diario."
   },
   "overrides": {
     "exp-esportunity": {
