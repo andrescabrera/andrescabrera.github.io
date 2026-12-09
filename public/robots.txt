@@ -2,4 +2,34 @@ User-agent: *
 Allow: /
 Disallow: /cv/
 
+# AI crawlers / LLM agents — keep unlisted CV pages out of their indexes too
+User-agent: GPTBot
+Disallow: /cv/
+User-agent: OAI-SearchBot
+Disallow: /cv/
+User-agent: ChatGPT-User
+Disallow: /cv/
+User-agent: ClaudeBot
+Disallow: /cv/
+User-agent: Claude-Web
+Disallow: /cv/
+User-agent: anthropic-ai
+Disallow: /cv/
+User-agent: CCBot
+Disallow: /cv/
+User-agent: Google-Extended
+Disallow: /cv/
+User-agent: PerplexityBot
+Disallow: /cv/
+User-agent: Applebot-Extended
+Disallow: /cv/
+User-agent: Bytespider
+Disallow: /cv/
+User-agent: Amazonbot
+Disallow: /cv/
+User-agent: Meta-ExternalAgent
+Disallow: /cv/
+User-agent: Diffbot
+Disallow: /cv/
+
 Sitemap: https://andrescabrera.com.ar/sitemap.xml
