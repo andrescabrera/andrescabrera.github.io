@@ -10,26 +10,26 @@
       "es": "Ingeniero Backend Java"
     },
     "specialty": {
-      "en": "Backend · JVM · Distributed systems on AWS",
-      "es": "Backend · JVM · Sistemas distribuidos en AWS"
+      "en": "Backend · JVM · GraphQL · Distributed systems on AWS",
+      "es": "Backend · JVM · GraphQL · Sistemas distribuidos en AWS"
     }
   },
   "summary": {
-    "en": "Backend engineer with 10+ years across travel tech and payments, building JVM systems in Java and Kotlin plus Node.js services. I design event-driven microservices on AWS (Kafka, SQS), GraphQL gateways/BFFs and high-throughput, resilient production platforms — 12M flight searches/day. Tech lead coordinating teams across Mexico, Colombia and Argentina; agent-assisted delivery is part of my daily workflow.",
-    "es": "Ingeniero backend con 10+ años en travel tech y pagos, construyendo sistemas JVM en Java y Kotlin junto a servicios Node.js. Diseño microservicios orientados a eventos en AWS (Kafka, SQS), gateways/BFF GraphQL y plataformas de producción de alto throughput y resilientes — 12M búsquedas de vuelos diarias. Tech lead coordinando equipos en México, Colombia y Argentina; la entrega asistida por agentes forma parte de mi flujo diario."
+    "en": "Backend engineer with 10+ years across travel tech and payments, building JVM systems in Java and Kotlin plus Node.js services. I design event-driven microservices on AWS (Kafka, SQS), build GraphQL BFFs from scratch, and run high-throughput, resilient production platforms — 12M flight searches/day. Tech lead coordinating teams across Mexico, Colombia and Argentina; agent-assisted delivery is part of my daily workflow.",
+    "es": "Ingeniero backend con 10+ años en travel tech y pagos, construyendo sistemas JVM en Java y Kotlin junto a servicios Node.js. Diseño microservicios orientados a eventos en AWS (Kafka, SQS), construyo BFF GraphQL desde cero y sostengo plataformas de producción de alto throughput y resilientes — 12M búsquedas de vuelos diarias. Tech lead coordinando equipos en México, Colombia y Argentina; la entrega asistida por agentes forma parte de mi flujo diario."
   },
   "overrides": {
     "exp-esportunity": {
       "highlights": {
         "en": [
-          "Built an event-driven esports platform on AWS as part of the founding engineering team, from initial development to production launch.",
-          "Built the entire BFF in Node.js — NestJS on Fastify with a Mercurius GraphQL gateway — collapsing calls to 10+ microservices into a single simplified entrypoint; later migrated it to Bun.",
+          "Built an event-driven esports platform on AWS as part of the founding team, drafting the initial architecture and infrastructure-as-code with Terraform through production launch.",
+          "Built the BFF from scratch in Node.js — NestJS on Fastify with a Mercurius GraphQL gateway — collapsing 10+ microservices into a single entrypoint; later migrated it to Bun.",
           "Implemented real-time chat with WebSockets and Redis Pub/Sub that served thousands of concurrent users in production.",
           "Developed post lookup algorithms with an estimated 40–60% improvement in timeline rendering, and contributed to technical, business and hiring decisions."
         ],
         "es": [
-          "Construí una plataforma de esports orientada a eventos sobre AWS como parte del equipo técnico fundador, desde el desarrollo inicial hasta su lanzamiento.",
-          "Construí todo el BFF en Node.js — NestJS sobre Fastify con un gateway GraphQL en Mercurius — agrupando 10+ microservicios en un único entrypoint simplificado; luego lo migramos a Bun.",
+          "Construí una plataforma de esports orientada a eventos sobre AWS como parte del equipo fundador: arquitectura inicial e infra-as-code con Terraform hasta el lanzamiento.",
+          "Construí el BFF desde cero en Node.js — NestJS sobre Fastify con un gateway GraphQL en Mercurius — agrupando 10+ microservicios en un único entrypoint; luego lo migramos a Bun.",
           "Implementé el chat con WebSockets y Redis Pub/Sub, que atendió a miles de usuarios concurrentes en producción.",
           "Desarrollé algoritmos de búsqueda de publicaciones con una mejora estimada del 40–60 % en el renderizado del timeline, y aporté a decisiones técnicas, de negocio y de contratación."
         ]
@@ -48,6 +48,16 @@
       }
     }
   },
+  "skills": [
+    {
+      "id": "iac",
+      "name": {
+        "en": "Infrastructure as code",
+        "es": "Infraestructura como código"
+      },
+      "items": ["Terraform"]
+    }
+  ],
   "recentExperienceCount": 3,
   "compactHighlightCount": 2,
   "compactLayout": true,
