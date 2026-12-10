@@ -1,0 +1,73 @@
+{
+  "id": "senior-java-p6d4",
+  "title": {
+    "en": "Senior Java Engineer",
+    "es": "Senior Java Engineer"
+  },
+  "headline": {
+    "title": {
+      "en": "Software Engineer",
+      "es": "Ingeniero de Software"
+    },
+    "specialty": {
+      "en": "Backend · Java & JVM · Spring · Event-driven microservices on AWS",
+      "es": "Backend · Java y JVM · Spring · Microservicios orientados a eventos en AWS"
+    }
+  },
+  "summary": {
+    "en": "Senior backend engineer with 10+ years across travel tech, fintech and payments, building JVM services (Java, Kotlin, Spring) and event-driven microservices on AWS. I containerize with Docker and Kubernetes, run CI/CD pipelines, and design data layers across SQL (PostgreSQL) and NoSQL (MongoDB, Redis). Production-proven at scale: 12M flight searches/day. Tech lead coordinating engineers across Mexico, Colombia and Argentina.",
+    "es": "Ingeniero backend senior con 10+ años en travel tech, fintech y pagos, construyendo servicios JVM (Java, Kotlin, Spring) y microservicios orientados a eventos en AWS. Containerizo con Docker y Kubernetes, sostengo pipelines de CI/CD y diseño capas de datos entre SQL (PostgreSQL) y NoSQL (MongoDB, Redis). Probado en producción a escala: 12M búsquedas de vuelos diarias. Tech lead coordinando ingenieros en México, Colombia y Argentina."
+  },
+  "overrides": {
+    "exp-starlings": {
+      "highlights": {
+        "en": [
+          "Modernized infrastructure and introduced Docker containers in production on a JVM (Kotlin/Java) platform, sustaining 12M flight searches per day.",
+          "Independently implemented Air Europa (UX/PROS), Turkish Airlines (TK), Volaris (Y4) and Travelfusion integrations; resolved complex Sabre NDC-S and Amadeus NDC-X issues.",
+          "Designed end-to-end observability for Search, Confirm, Issue and Retrieve, including Ancillaries and Exchange."
+        ],
+        "es": [
+          "Modernicé la infraestructura e implementé contenedores Docker en producción sobre una plataforma JVM (Kotlin/Java), sosteniendo 12M búsquedas de vuelos diarias.",
+          "Implementé de forma independiente las integraciones con Air Europa (UX/PROS), Turkish Airlines (TK), Volaris (Y4) y Travelfusion; resolví casos complejos de Sabre NDC-S y Amadeus NDC-X.",
+          "Diseñé observabilidad de punta a punta para Search, Confirm, Issue y Retrieve, incluidos Ancillaries y Exchange."
+        ]
+      }
+    },
+    "exp-esportunity": {
+      "highlights": {
+        "en": [
+          "Built an event-driven esports platform on AWS as part of the founding team, drafting the initial architecture and infrastructure-as-code with Terraform through production launch.",
+          "Built the BFF from scratch in Node.js — NestJS on Fastify with a Mercurius GraphQL gateway — collapsing 10+ microservices into a single entrypoint; later migrated it to Bun.",
+          "Implemented real-time chat with WebSockets and Redis Pub/Sub that served thousands of concurrent users in production.",
+          "Developed post lookup algorithms with an estimated 40–60% improvement in timeline rendering, and contributed to technical, business and hiring decisions."
+        ],
+        "es": [
+          "Construí una plataforma de esports orientada a eventos sobre AWS como parte del equipo fundador: arquitectura inicial e infra-as-code con Terraform hasta el lanzamiento.",
+          "Construí el BFF desde cero en Node.js — NestJS sobre Fastify con un gateway GraphQL en Mercurius — agrupando 10+ microservicios en un único entrypoint; luego lo migramos a Bun.",
+          "Implementé el chat con WebSockets y Redis Pub/Sub, que atendió a miles de usuarios concurrentes en producción.",
+          "Desarrollé algoritmos de búsqueda de publicaciones con una mejora estimada del 40–60 % en el renderizado del timeline, y aporté a decisiones técnicas, de negocio y de contratación."
+        ]
+      }
+    },
+    "exp-rappi": {
+      "highlights": {
+        "en": [
+          "Led the Authorizer team in Kotlin/Spring on Kubernetes, building card authorization and anti-fraud services with ISO8583 integrations over Netty.",
+          "Led the wallet movements core redesign in Go — performance and security — coordinating engineers across Mexico, Colombia and Argentina."
+        ],
+        "es": [
+          "Lideré el equipo Authorizer en Kotlin/Spring sobre Kubernetes, construyendo autorización de tarjetas y antifraude con integraciones ISO8583 sobre Netty.",
+          "Lideré el rediseño en Go del núcleo de movimientos de billetera — rendimiento y seguridad — coordinando ingenieros de México, Colombia y Argentina."
+        ]
+      }
+    }
+  },
+  "recentExperienceCount": 3,
+  "compactHighlightCount": 2,
+  "compactLayout": true,
+  "compactEarlier": true,
+  "output": {
+    "directory": "public/cv/senior-java-p6d4",
+    "filePrefix": "andrescabrera-cv-senior-java"
+  }
+}
